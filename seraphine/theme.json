@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "name": "Seraphine",
+  "author": "subtledreams",
+  "description": "Seraphine and her bat-cat familiar. Eighteen animations: idle moments, reactions, a walk and a full sleep sequence.",
+  "customization": {
+    "petTint": false
+  },
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 608,
+    "height": 608
+  },
+  "layout": {
+    "contentBox": {
+      "x": 82,
+      "y": 94,
+      "width": 436,
+      "height": 468
+    },
+    "centerX": 304,
+    "baselineY": 560,
+    "visibleHeightRatio": 0.47,
+    "baselineBottomRatio": 0.1
+  },
+  "eyeTracking": {
+    "enabled": false,
+    "states": []
+  },
+  "sleepSequence": {
+    "mode": "full"
+  },
+  "states": {
+    "idle": [
+      "seraphine-idle.webp"
+    ],
+    "thinking": [
+      "seraphine-thinking.webp"
+    ],
+    "working": [
+      "seraphine-typing.webp"
+    ],
+    "juggling": [
+      "seraphine-frazzled.webp"
+    ],
+    "attention": [
+      "seraphine-cheer.webp"
+    ],
+    "notification": [
+      "seraphine-wave.webp"
+    ],
+    "error": [
+      "seraphine-grumpy.webp"
+    ],
+    "sweeping": {
+      "fallbackTo": "working"
+    },
+    "carrying": {
+      "fallbackTo": "working"
+    },
+    "sleeping": [
+      "seraphine-sleep.webp"
+    ],
+    "roam": [
+      "seraphine-walk.webp"
+    ],
+    "waking": [
+      "seraphine-wake.webp"
+    ],
+    "yawning": [
+      "seraphine-yawn.webp"
+    ],
+    "dozing": [
+      "seraphine-doze.webp"
+    ],
+    "collapsing": [
+      "seraphine-collapse.webp"
+    ]
+  },
+  "workingTiers": [
+    {
+      "minSessions": 3,
+      "file": "seraphine-tinker.webp"
+    },
+    {
+      "minSessions": 1,
+      "file": "seraphine-typing.webp"
+    }
+  ],
+  "jugglingTiers": [
+    {
+      "minSessions": 1,
+      "file": "seraphine-frazzled.webp"
+    }
+  ],
+  "displayHintMap": {
+    "clawd-working-building.svg": "seraphine-tinker.webp",
+    "clawd-working-typing.svg": "seraphine-typing.webp",
+    "clawd-working-juggling.svg": "seraphine-frazzled.webp",
+    "clawd-working-thinking.svg": "seraphine-thinking.webp"
+  },
+  "idleAnimations": [
+    {
+      "file": "seraphine-sitting.webp",
+      "duration": 8106
+    },
+    {
+      "file": "seraphine-pet.webp",
+      "duration": 8106
+    }
+  ],
+  "timings": {
+    "minDisplay": {
+      "attention": 5082,
+      "notification": 5082,
+      "error": 5082,
+      "working": 1000,
+      "thinking": 1000
+    },
+    "autoReturn": {
+      "attention": 5082,
+      "notification": 5082,
+      "error": 5082
+    },
+    "mouseIdleTimeout": 20000,
+    "mouseSleepTimeout": 60000,
+    "wakeDuration": 5082,
+    "yawnDuration": 5082,
+    "collapseDuration": 5082,
+    "deepSleepTimeout": 180000,
+    "dndSleepTransitionSvg": "seraphine-sleepfast.webp",
+    "dndSleepTransitionDuration": 5082
+  },
+  "reactions": {
+    "drag": {
+      "file": "seraphine-surprised.webp"
+    },
+    "clickLeft": {
+      "file": "seraphine-wave.webp",
+      "duration": 5082
+    },
+    "clickRight": {
+      "file": "seraphine-wave.webp",
+      "duration": 5082
+    },
+    "annoyed": {
+      "file": "seraphine-grumpy.webp",
+      "duration": 5082
+    },
+    "double": {
+      "files": [
+        "seraphine-surprised.webp"
+      ],
+      "duration": 5082
+    }
+  },
+  "hitBoxes": {
+    "default": {
+      "x": 82,
+      "y": 94,
+      "w": 436,
+      "h": 468
+    },
+    "sleeping": {
+      "x": 66,
+      "y": 142,
+      "w": 476,
+      "h": 419
+    }
+  },
+  "sleepingHitboxFiles": [
+    "seraphine-sleep.webp"
+  ],
+  "fileHitBoxes": {
+    "seraphine-idle.webp": {
+      "x": 82,
+      "y": 94,
+      "w": 436,
+      "h": 468
+    },
+    "seraphine-sitting.webp": {
+      "x": 99,
+      "y": 94,
+      "w": 426,
+      "h": 467
+    },
+    "seraphine-thinking.webp": {
+      "x": 75,
+      "y": 67,
+      "w": 470,
+      "h": 512
+    },
+    "seraphine-typing.webp": {
+      "x": 121,
+      "y": 166,
+      "w": 426,
+      "h": 395
+    },
+    "seraphine-tinker.webp": {
+      "x": 123,
+      "y": 152,
+      "w": 458,
+      "h": 409
+    },
+    "seraphine-frazzled.webp": {
+      "x": 70,
+      "y": 88,
+      "w": 478,
+      "h": 473
+    },
+    "seraphine-sleep.webp": {
+      "x": 66,
+      "y": 142,
+      "w": 476,
+      "h": 419
+    },
+    "seraphine-surprised.webp": {
+      "x": 56,
+      "y": 67,
+      "w": 522,
+      "h": 494
+    },
+    "seraphine-cheer.webp": {
+      "x": 91,
+      "y": 35,
+      "w": 438,
+      "h": 525
+    },
+    "seraphine-grumpy.webp": {
+      "x": 99,
+      "y": 89,
+      "w": 422,
+      "h": 471
+    },
+    "seraphine-wave.webp": {
+      "x": 98,
+      "y": 95,
+      "w": 434,
+      "h": 466
+    },
+    "seraphine-pet.webp": {
+      "x": 65,
+      "y": 94,
+      "w": 452,
+      "h": 468
+    },
+    "seraphine-walk.webp": {
+      "x": 122,
+      "y": 84,
+      "w": 362,
+      "h": 481
+    },
+    "seraphine-wake.webp": {
+      "x": 66,
+      "y": 49,
+      "w": 544,
+      "h": 518
+    },
+    "seraphine-yawn.webp": {
+      "x": 76,
+      "y": 93,
+      "w": 469,
+      "h": 468
+    },
+    "seraphine-doze.webp": {
+      "x": 142,
+      "y": 166,
+      "w": 380,
+      "h": 391
+    },
+    "seraphine-collapse.webp": {
+      "x": 58,
+      "y": 143,
+      "w": 491,
+      "h": 455
+    },
+    "seraphine-sleepfast.webp": {
+      "x": 60,
+      "y": 93,
+      "w": 483,
+      "h": 490
+    }
+  },
+  "miniMode": {
+    "supported": false
+  },
+  "objectScale": {
+    "widthRatio": 0.774193,
+    "heightRatio": 0.774193,
+    "offsetX": 0.112903,
+    "offsetY": 0.112903,
+    "imgWidthRatio": 0.774193,
+    "imgOffsetX": 0.112903,
+    "imgBottom": 0.112903,
+    "objBottom": 0.112903
+  },
+  "fileViewBoxes": {
+    "seraphine-wake.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    },
+    "seraphine-yawn.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    },
+    "seraphine-collapse.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    },
+    "seraphine-wave.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    },
+    "seraphine-cheer.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    },
+    "seraphine-grumpy.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    },
+    "seraphine-surprised.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    },
+    "seraphine-sleepfast.webp": {
+      "x": -50,
+      "y": -100,
+      "width": 708,
+      "height": 708
+    }
+  }
+}
