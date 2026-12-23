@@ -88,7 +88,7 @@ Leave her alone and she yawns, sits, dozes, and finally lies down. Move the mous
 
 Seraphine is a theme for [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk), a desktop pet that reacts to AI coding tools such as Claude Code. Install Clawd on Desk first.
 
-1. Download this repository: **Code → Download ZIP**, then unzip it.
+1. Download `seraphine-v1.0.0.zip` from the [latest release](https://github.com/subtledreams/seraphine/releases/latest) and unzip it.
 2. Copy the `seraphine` folder into your Clawd on Desk themes folder:
    - Windows: `%APPDATA%\clawd-on-desk\themes\`
    - macOS: `~/Library/Application Support/clawd-on-desk/themes/`
